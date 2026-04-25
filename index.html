@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Hammad Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🛍️ Hammad Sports & Stationery</h1>
+
+        <!-- PRODUCTS -->
+        <div class="products">
+
+            <div class="product">
+                <img src="images/bat.jpg">
+                <h3>Plastic Cricket Bat</h3>
+                <p>₹350</p>
+                <button onclick="addToCart('Bat',350)">Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <img src="images/bag.jpg">
+                <h3>School Backpack</h3>
+                <p>₹580</p>
+                <button onclick="addToCart('Bag',580)">Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <img src="images/table.jpg">
+                <h3>Study Table</h3>
+                <p>₹560</p>
+                <button onclick="addToCart('Table',560)">Add to Cart</button>
+            </div>
+
+        </div>
+
+        <!-- CART -->
+        <div class="box">
+            <h2>🛒 Cart</h2>
+            <ul id="cartItems"></ul>
+            <p>Total: ₹<span id="total">0</span></p>
+        </div>
+
+        <!-- ORDER -->
+        <div class="box">
+            <h2>📦 Place Order</h2>
+
+            <input id="name" placeholder="Your Name">
+            <input id="address" placeholder="Your Address">
+
+            <button onclick="orderWhatsApp()" class="btn whatsapp">
+                Order on WhatsApp
+            </button><script>
+                function orderWhatsApp() {
+                    const phone = "918491981927"; // your number (no +)
+
+                    const message = "Hello, I want to place an order from your website.";
+
+                    const url = "https://wa.me/" + phone + "?text=" + encodeURIComponent(message);
+
+                    window.open(url, "_blank");
+                }
+            </script>
+            <button onclick="generateInvoice()" class="btn pay">Invoice</button>
+        </div>
+
+        <!-- MAP -->
+        <div class="box">
+            <h2>📍 Our Location</h2><div class="map">
+                <iframe src="https://www.google.com/maps?q=Tregham+Kupwara&output=embed" width="100%" height="250"
+                    style="border:0; border-radius:12px;" allowfullscreen="" loading="lazy">
+                </iframe>
+            </div>
+        </div>
+
+        <!-- CONNECT -->
+        <div class="box center">
+            <h2>📞 Connect With Us</h2>📞 Connect With Us</h2><a href="https://wa.me/918491981927?text=Hello%20I%20want%20to%20order%20from%20Hammad%20Store"
+                target="_blank" class="btn wa">
+                💬 WhatsApp Owner
+
+            <a href="https://www.instagram.com/hammadsportstrehgam" target="_blank" class="btn insta">
+                📦 Store Instagram
+            </a>
+
+        </div>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+
+            <h3>👨‍💻 Developed by</h3>
+            <p class="dev">Zubair Ahmad Dar</p>
+
+            <a href="https://www.instagram.com/_zubairdar77" target="_blank" class="insta-btn">
+                @_zubairdar77
+            </a>
+
+            <p class="small">
+                Need a website or app? Contact me on Instagram
+            </p>
+
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html><div class="box center">
+
+    <h2>
+    </a>
+    </a>
+
+    <!-- STORE INSTAGRAM -->
+    <a href="https://www.instagram.com/hammadsportstrehgam" target="_blank" class="btn insta">
+        📦 Store Instagram
+    </a>
+
+    
+
+</div>
